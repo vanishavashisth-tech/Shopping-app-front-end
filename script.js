@@ -24,7 +24,7 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 3,
-    title: "Men's Running Sports Shoes",
+    title: "Nike Sports Shoes for Men's",
     category: "men's clothing",
     price: 2499,
     rating: { rate: 4.3, count: 210 },
@@ -33,7 +33,7 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 4,
-    title: "Women's Floral Kurta Set",
+    title: "Saree for Women's",
     category: "women's clothing",
     price: 1199,
     rating: { rate: 4.6, count: 340 },
@@ -42,7 +42,7 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 5,
-    title: "Women's Summer Dress",
+    title: "Women's Summer One piece Dress",
     category: "women's clothing",
     price: 1599,
     rating: { rate: 4.4, count: 178 },
@@ -51,7 +51,7 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 6,
-    title: "Women's Embroidered Anarkali Dress",
+    title: "Women's Embroidered Sharara Set",
     category: "women's clothing",
     price: 2299,
     rating: { rate: 4.7, count: 95 },
@@ -60,7 +60,7 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 7,
-    title: "Gold Plated Mangalsutra",
+    title: "Gold Plated Pendent",
     category: "jewelery",
     price: 3499,
     rating: { rate: 4.8, count: 64 },
@@ -69,16 +69,16 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 8,
-    title: "Silver Toe Ring Set",
+    title: "Diamond 18 Carat Bangle",
     category: "jewelery",
-    price: 399,
+    price: 5000,
     rating: { rate: 4.1, count: 220 },
     image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=400&fit=crop",
     description: "Set of 4 pure silver toe rings. Adjustable size and comfortable fit for all-day wear."
   },
   {
     id: 9,
-    title: "Kundan Necklace Set",
+    title: "Earring Set",
     category: "jewelery",
     price: 1899,
     rating: { rate: 4.5, count: 112 },
@@ -91,7 +91,7 @@ const FAKE_PRODUCTS = [
     category: "jewelery",
     price: 799,
     rating: { rate: 4.3, count: 189 },
-    image: "https://images.unsplash.com/photo-1573408301185-9519f94816b5?w=400&h=400&fit=crop",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN1xU-Ox0aLDy7M1LIYzTy3nSZLbi2PYOKX9_E6Mu5Fw&s",
     description: "Beautiful diamond-look bangles set. Lightweight, durable and scratch resistant."
   },
   {
@@ -105,9 +105,9 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 12,
-    title: "65W Fast Charger (USB-C)",
+    title: "Mi Boost Pro Power Bank",
     category: "electronics",
-    price: 699,
+    price: 3299,
     rating: { rate: 4.2, count: 3200 },
     image: "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400&h=400&fit=crop",
     description: "65W turbo charging adapter compatible with all USB-C phones, tablets and laptops."
@@ -118,7 +118,7 @@ const FAKE_PRODUCTS = [
     category: "electronics",
     price: 15999,
     rating: { rate: 4.3, count: 1800 },
-    image: "https://images.unsplash.com/photo-1593359677879-a4bb92f829e1?w=400&h=400&fit=crop",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk2VOPi8lXOWAUI9aX8nZD9tlkgueLE20R3g0vT3rbTQ&s=10",
     description: "Full HD 1080p smart LED TV with built-in Wi-Fi, Netflix, YouTube and slim bezel design."
   },
   {
@@ -150,7 +150,7 @@ const FAKE_PRODUCTS = [
   },
   {
     id: 17,
-    title: "Women's Printed Palazzo Set",
+    title: "Women's Printed Bra",
     category: "women's clothing",
     price: 899,
     rating: { rate: 4.5, count: 267 },
@@ -163,7 +163,7 @@ const FAKE_PRODUCTS = [
     category: "jewelery",
     price: 599,
     rating: { rate: 4.6, count: 430 },
-    image: "https://images.unsplash.com/photo-1651003900550-76e07c1d8bad?w=400&h=400&fit=crop",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5jEbNKvXUHHp_3jdA4S1dZZc9NoZYcjmomaMBY46JMg&s=10",
     description: "Classic pearl drop earrings with gold-plated base. Elegant and suitable for all occasions."
   },
   {
@@ -172,7 +172,7 @@ const FAKE_PRODUCTS = [
     category: "electronics",
     price: 1799,
     rating: { rate: 4.2, count: 920 },
-    image: "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400&h=400&fit=crop",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8CrLh3HLAZff-QVOAw1BRnlsPX9ZA-Y8XXqhnFye6JA&s=10",
     description: "1200W professional hair dryer with 2 speed settings, cool shot button and concentrator nozzle."
   },
   {
@@ -181,7 +181,7 @@ const FAKE_PRODUCTS = [
     category: "men's clothing",
     price: 1399,
     rating: { rate: 4.4, count: 312 },
-    image: "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=400&h=400&fit=crop",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZsaGr8pq_-E8T9vTIkUskWlN1L0VYupPtOYFpRKWyjA&s",
     description: "Premium cotton kurta pyjama set for festivals and celebrations. Easy machine wash care."
   },
 ];
